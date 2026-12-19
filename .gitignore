@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+*.env
+Kitap Düzeltici.app/
+samples/_work*/
+samples/*_fixed.epub
+samples/*_fixed.html
+samples/*_fixed.csv
+samples/*_out.epub
+samples/*_rebuilt.epub
+samples/*.job.db*
+samples/*.dictionary.json
+*.job.db*
+build/
+dist/
